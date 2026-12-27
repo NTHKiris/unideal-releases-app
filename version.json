@@ -1,7 +1,7 @@
 {
-  "version": "1.0.20",
-  "versionCode": 55,
-  "apkUrl": "https://github.com/NTHKiris/unideal-releases-app/releases/download/v1.0.20/unideal-pos-1.0.20.apk",
-  "sha256": "9d777beff5fcd71babedf5171c1fc213dd7b632dbc3b8608021403e32b220a88",
-  "notes": "1.0.20 vc55: bản production kết nối API tại api.unideal.tech; cập nhật ứng dụng POS."
+  "version": "1.0.21",
+  "versionCode": 56,
+  "apkUrl": "https://github.com/NTHKiris/unideal-releases-app/releases/download/v1.0.21/unideal-pos-1.0.21.apk",
+  "sha256": "2d455708b0b7754221384cf358681c53c9dd976f5588a2ec0d6865f0dfe9a97a",
+  "notes": "1.0.21 vc56: order QR tại bàn, cân món theo gram, xác nhận/gửi bếp và cải thiện in phiếu. Production API: api.unideal.tech."
 }
